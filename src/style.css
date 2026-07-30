@@ -1,0 +1,46 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  position: relative;
+  height: 100vh;
+}
+
+.messages {
+  display: flex;
+  gap: 0;
+  flex-direction: column;
+  position: absolute;
+  left: 50%;
+  top: 50px;
+  transform: translateX(-50%);
+  width: 460px;
+}
+
+.message {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  border: 1px solid black;
+  padding: 10px;
+}
+
+.email {
+  width: 150px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  margin-right: 10px;
+}
+
+.text {
+  align-self: flex-start;
+  flex: 1;
+}
+
+.date {
+  white-space: nowrap;
+}
